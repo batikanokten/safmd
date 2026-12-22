@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.DS_Store
+Thumbs.db
+antigravity_prompt_document_to_markdown_converter.md
